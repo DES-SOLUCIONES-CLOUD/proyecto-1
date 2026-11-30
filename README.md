@@ -1,5 +1,7 @@
 # Plataforma MOOC
 
+Video de sustentación de la Entrega 5: [https://youtu.be/DydquqKVInE](https://youtu.be/DydquqKVInE)
+
 ## Integrantes
 
 - Juan David Guzman Casadiego
