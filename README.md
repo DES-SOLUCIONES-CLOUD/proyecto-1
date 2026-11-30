@@ -332,6 +332,7 @@ siembra con `ADMIN_EMAIL` y `ADMIN_PASSWORD` en el `.env`.
 * **Diagrama:** [docs/entrega5/arquitectura.png](docs/entrega5/arquitectura.png).
 * **Código de la función:** [backend/funciones/audio/](backend/funciones/audio/). **Terraform:** [deploy/gcp/terraform/](deploy/gcp/terraform/) ([funcion.tf](deploy/gcp/terraform/funcion.tf)).
 * **Evidencias:** [docs/entrega5/evidencias.md](docs/entrega5/evidencias.md).
+* **Video de sustentación:** [https://youtu.be/DydquqKVInE](https://youtu.be/DydquqKVInE)
 
 ## Entrega 4 — Cloud Run y Cloud Pub/Sub
 
